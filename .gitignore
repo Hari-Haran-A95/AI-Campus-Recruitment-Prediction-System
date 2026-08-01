@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# C++ Build
+*.exe
+*.o
+*.obj
+
+# OS files
+.DS_Store
+Thumbs.db
+Dataset/temp_predict.csv
+Dataset/prediction_result.txt
