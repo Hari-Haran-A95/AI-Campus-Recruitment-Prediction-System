@@ -1,7 +1,5 @@
 # AI-Campus-Recruitment-Prediction-System
 Campus Recruitment Prediction System developed using C++. Evaluates student placement eligibility through a rule-based scoring system using academic and skill-based parameters.
-# AI-Powered Campus Recruitment Prediction and Career Recommendation System
-
 A hybrid software system that combines a C++ backend with Machine Learning models developed in Python to automate campus recruitment analysis, placement prediction, and career recommendation.
 
 ---
